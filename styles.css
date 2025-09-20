@@ -1,0 +1,15 @@
+#gameOver {
+    color: white;
+    position: absolute;
+    top: 30%;
+    right: 50%;
+    font-size: 100px;
+}
+
+#count {
+    color: gray;
+    position: absolute;
+    top: 0;
+    left: 20px;
+    font-size:x-large
+}

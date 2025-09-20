@@ -1,0 +1,14 @@
+beginPath() --> begin a new path or reset the old path 
+closePath() --> create a path from the current point to the point back to the intial point
+stroke() --> draw the line
+fill() --> draw a shape with fill body
+isPointInPath() --> return true or false
+moveTo() --> move to a path without drawing in path
+lineTo() --> draw a line from intial to current point 
+fill() --> fills the path
+rect(x,y,width,height) --> create a rect in the canvas
+stroke() --> draw the current path
+strkoStyle = "color" --> color of the line
+arc(x,y,r,sAngle,eAngle,2*Math.PI);
+fillRect()
+strokeRect()
